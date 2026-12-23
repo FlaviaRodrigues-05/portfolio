@@ -5,7 +5,7 @@
 // ---------------------------------------------------------------------
 
 export const personalInfo = {
-  name: "Flavia Rodrigues",
+  name: "Flavia Furtado",
   title: "Computer Science Student",
   location: "Malad, Mumbai",
   email: "flaviavinrodrigues@gmail.com",
